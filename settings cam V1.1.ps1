@@ -5,19 +5,13 @@ $watch.Start()
 #Авторизация
 #Автоматическое подставление логина и пароля
 $user_ = "admin"
-$pass_ = "r@vthf123"
+$pass_ = "пароль от камеры"
 $secpasswd_ = ConvertTo-SecureString $pass_ -AsPlainText -Force
 $cred_ = New-Object System.Management.Automation.PSCredential($user_, $secpasswd_)
 
 # Получаем текущую дату
 $currentDate = Get-Date -Format "dd-MM-yyyy"
 
-#Батайск  /24
-#$IPL=  '10.0.44.'
-#$IPL=  '10.0.45.'
-#$Mask= '255.255.254.0'
-#$Gateway= '10.0.44.1'
-#$DNS = '10.0.44.1' 
 
 #Хутор  /24
 $IPL = '10.0.20.'
@@ -25,13 +19,8 @@ $Mask = '255.255.255.0'
 $Gateway = '10.0.20.1'
 $DNS = '10.0.20.1' 
 
-#Краснодар /25
-#$IPL=  '10.0.61.'
-#$Mask= '255.255.255.128'
-#$Gateway= '10.0.61.1'
-#$DNS = '10.0.61.1'   
 
-$logFile = "W:\Skripts\logs\logfiles\logfile_Cam_Hik$(Get-Date -Format 'dd-MM-yyyy').txt"
+$logFile = "С:\путь к вашему лог файлу\logfile_Cam_Hik$(Get-Date -Format 'dd-MM-yyyy').txt"
 
 for ($i = 9; $i -le 50; $i++) {
   # Переменная для подставления IP адреса
